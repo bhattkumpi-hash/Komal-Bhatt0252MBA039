@@ -1,0 +1,6 @@
+{
+  "name": "PulseMetric Analytics",
+  "description": "Enterprise user analytics and real-time performance metrics dashboard prototype with synthetic session telemetry, dynamic business reports, and workflow validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
